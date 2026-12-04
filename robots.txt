@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://baggottsbots.github.io/daufuskiecottages-com/sitemap.xml
+Sitemap: https://daufuskiecottages.com/sitemap.xml
